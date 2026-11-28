@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 340" role="img" aria-labelledby="title">
+  <title id="title">Sample baseball trading card illustration</title>
+  <rect x="3" y="3" width="234" height="334" rx="8" fill="#f8f2de" stroke="#263e39" stroke-width="6"/>
+  <rect x="15" y="15" width="210" height="310" rx="2" fill="#c6d3bf"/>
+  <path d="M15 242L225 89v179H15z" fill="#a2b69e"/>
+  <circle cx="120" cy="142" r="68" fill="#e6a18b"/>
+  <path d="M65 193c19-20 33-27 55-27s37 7 55 27l14 55H51z" fill="#28483f"/>
+  <circle cx="120" cy="132" r="31" fill="#f4d0ad"/>
+  <path d="M89 127c1-23 13-36 32-36 21 0 33 14 33 31h-55l-10 9z" fill="#28483f"/>
+  <path d="M108 181l12 15 12-15 10 67H98z" fill="#f8f2de"/>
+  <text x="120" y="42" text-anchor="middle" fill="#28483f" font-family="sans-serif" font-size="10" font-weight="bold" letter-spacing="3">THE DIAMOND</text>
+  <rect x="15" y="264" width="210" height="61" fill="#28483f"/>
+  <text x="120" y="291" text-anchor="middle" fill="#f8f2de" font-family="sans-serif" font-size="20" font-weight="bold" letter-spacing="2">BASEBALL</text>
+  <text x="120" y="311" text-anchor="middle" fill="#e6a18b" font-family="sans-serif" font-size="8" letter-spacing="3">0604 RIPS • SAMPLE</text>
+</svg>

@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 340" role="img" aria-labelledby="title">
+  <title id="title">Sample football trading card illustration</title>
+  <rect x="3" y="3" width="234" height="334" rx="8" fill="#f8f2de" stroke="#263e39" stroke-width="6"/>
+  <rect x="15" y="15" width="210" height="310" rx="2" fill="#d0cfaf"/>
+  <path d="M15 225L225 55v171L15 290z" fill="#b3b99a"/>
+  <circle cx="120" cy="143" r="68" fill="#e6a18b"/>
+  <path d="M55 242c5-45 24-67 65-67s60 22 65 67z" fill="#28483f"/>
+  <circle cx="120" cy="137" r="30" fill="#d8ad89"/>
+  <path d="M86 132c0-27 14-41 34-41s34 14 34 41z" fill="#28483f"/>
+  <path d="M91 139h58m-49-12v27m40-27v27" fill="none" stroke="#f8f2de" stroke-width="5"/>
+  <text x="120" y="42" text-anchor="middle" fill="#28483f" font-family="sans-serif" font-size="10" font-weight="bold" letter-spacing="3">SUNDAY LEGENDS</text>
+  <rect x="15" y="264" width="210" height="61" fill="#28483f"/>
+  <text x="120" y="291" text-anchor="middle" fill="#f8f2de" font-family="sans-serif" font-size="20" font-weight="bold" letter-spacing="2">FOOTBALL</text>
+  <text x="120" y="311" text-anchor="middle" fill="#e6a18b" font-family="sans-serif" font-size="8" letter-spacing="3">0604 RIPS • SAMPLE</text>
+</svg>

@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 340" role="img" aria-labelledby="title">
+  <title id="title">Sample basketball trading card illustration</title>
+  <rect x="3" y="3" width="234" height="334" rx="8" fill="#f9f0e2" stroke="#263e39" stroke-width="6"/>
+  <rect x="15" y="15" width="210" height="310" rx="2" fill="#e9a18b"/>
+  <path d="M15 78L225 15v175L15 253z" fill="#d48673"/>
+  <circle cx="120" cy="143" r="68" fill="#f2d3b6"/>
+  <path d="M65 242c4-48 18-68 55-68s51 20 55 68z" fill="#28483f"/>
+  <circle cx="120" cy="135" r="31" fill="#b8795b"/>
+  <path d="M89 130c0-25 13-37 31-37 19 0 32 12 32 37-6-10-12-15-20-17-12 9-27 14-43 17z" fill="#263e39"/>
+  <path d="M102 179l18 16 18-16 5 63H97z" fill="#f8f2de"/>
+  <text x="120" y="42" text-anchor="middle" fill="#28483f" font-family="sans-serif" font-size="10" font-weight="bold" letter-spacing="3">ABOVE THE RIM</text>
+  <rect x="15" y="264" width="210" height="61" fill="#28483f"/>
+  <text x="120" y="291" text-anchor="middle" fill="#f8f2de" font-family="sans-serif" font-size="19" font-weight="bold" letter-spacing="1">BASKETBALL</text>
+  <text x="120" y="311" text-anchor="middle" fill="#e6a18b" font-family="sans-serif" font-size="8" letter-spacing="3">0604 RIPS • SAMPLE</text>
+</svg>

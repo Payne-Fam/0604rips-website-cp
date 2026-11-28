@@ -1,6 +1,7 @@
 import { DatabaseSync } from 'node:sqlite';
+import { resolve } from 'node:path';
 
-const database = new URL('../../data/cards.db', import.meta.url);
+const database = resolve(process.cwd(), 'data/cards.db');
 
 export function getCards(status) {
   const db = new DatabaseSync(database, { readOnly: true });
