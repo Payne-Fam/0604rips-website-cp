@@ -1,0 +1,18 @@
+{
+  "name": "0604rips-website-cp",
+  "version": "1.0.0",
+  "description": "A trading card storefront for 0604 Rips.",
+  "type": "module",
+  "scripts": {
+    "dev": "astro dev",
+    "build": "astro build",
+    "preview": "astro preview"
+  },
+  "private": true,
+  "engines": {
+    "node": ">=22.23.4"
+  },
+  "dependencies": {
+    "astro": "^7.4.13"
+  }
+}

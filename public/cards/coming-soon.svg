@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 340" role="img" aria-labelledby="title">
+  <title id="title">Sample mystery trading card illustration</title>
+  <rect x="3" y="3" width="234" height="334" rx="8" fill="#f8f2de" stroke="#263e39" stroke-width="6"/>
+  <rect x="15" y="15" width="210" height="310" rx="2" fill="#28483f"/>
+  <circle cx="120" cy="152" r="76" fill="none" stroke="#789488" stroke-width="1"/>
+  <circle cx="120" cy="152" r="62" fill="none" stroke="#789488" stroke-width="1"/>
+  <text x="120" y="42" text-anchor="middle" fill="#e6a18b" font-family="sans-serif" font-size="10" font-weight="bold" letter-spacing="3">THE NEXT FIND</text>
+  <text x="120" y="186" text-anchor="middle" fill="#e6a18b" font-family="sans-serif" font-size="100" font-weight="bold">?</text>
+  <rect x="15" y="264" width="210" height="61" fill="#e6a18b"/>
+  <text x="120" y="291" text-anchor="middle" fill="#28483f" font-family="sans-serif" font-size="20" font-weight="bold" letter-spacing="2">ON DECK</text>
+  <text x="120" y="311" text-anchor="middle" fill="#28483f" font-family="sans-serif" font-size="8" letter-spacing="3">0604 RIPS • SAMPLE</text>
+</svg>
